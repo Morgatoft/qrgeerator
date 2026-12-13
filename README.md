@@ -1,0 +1,2 @@
+# qrgeerator
+Qr code generator
